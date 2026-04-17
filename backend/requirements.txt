@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+matplotlib
+seaborn
+anthropic
+google-genai
+python-multipart
+python-dotenv
