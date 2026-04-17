@@ -37,7 +37,8 @@ GOOGLE_API_KEY=AIza...
 - **Anthropic key**: Get one at https://console.anthropic.com
 - **Google Gemini key**: Get one at https://aistudio.google.com
 
-You need at least one key. Both are needed for the side-by-side model comparison feature.
+You need at least one key. Both are needed for the side-by-side model comparison feature. 
+note: The architecture supports any LLM provider. Currently configured for Anthropic (Claude) and Google (Gemini). Additional providers can be added in backend/services/llm_client.py. 
 
 ### 3. Frontend
 
